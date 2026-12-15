@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://happ-gid.vercel.app/sitemap.xml
