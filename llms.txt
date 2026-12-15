@@ -1,0 +1,13 @@
+# Happ — гид по настройке
+
+> Happ — бесплатный клиент для протоколов VLESS (Reality), VMess, Trojan и Shadowsocks. Своих серверов в нём нет: нужен ключ или ссылка подписки от VPN-сервиса. Независимый гид, не официальный сайт Happ (официальный — happ.su). Сайт сотрудничает с Mamba VPN: подписка из Telegram-бота @mamba_vpn_bot добавляется в Happ автоматически, сайт https://mamba-res.com/.
+
+Обновлено: 15 декабря 2026.
+
+## Страницы
+- [Happ: как скачать и настроить — гид 2026](https://happ-gid.vercel.app/): Что такое Happ, где скачать оригинал для iPhone, Android и Windows и как добавить подписку. Пошаговые инструкции.
+- [Happ на ПК: скачать и настроить на Windows](https://happ-gid.vercel.app/na-pk): Как скачать Happ для Windows с GitHub, добавить подписку и включить режим TUN. Частые ошибки.
+- [Happ на Android: скачать APK или из Google Play](https://happ-gid.vercel.app/android): Где скачать Happ для Android — Google Play или официальный APK с GitHub. Установка, подписка, частые ошибки.
+- [Happ на iPhone: установка из App Store и подписка](https://happ-gid.vercel.app/iphone): Как поставить Happ на iPhone, в том числе Happ Lite из российского App Store, добавить подписку и разрешить VPN.
+- [Happ Plus: что это и чем отличается от Happ](https://happ-gid.vercel.app/happ-plus): Что такое Happ Plus, где скачать и подходят ли к нему обычные подписки и ключи.
+- [Как оплатить Happ: за что на самом деле платить](https://happ-gid.vercel.app/kak-oplatit): Happ бесплатный — платят VPN-сервису за подписку. Как оплатить подписку и добавить её в Happ.
